@@ -1,0 +1,134 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* App container */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+}
+
+/* Glass card */
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 25px;
+    color: white;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.card h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Search form */
+#search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#city-input {
+    flex: 1;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #333;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f1f1f1;
+}
+
+/* Weather display */
+#weather-display {
+    text-align: center;
+}
+
+#weather-display img {
+    width: 80px;
+}
+
+/* Temperature */
+#temperature {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Description */
+#description {
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+/* Details grid */
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.details div {
+    background: rgba(255,255,255,0.2);
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+/* Loading & error */
+#loading,
+#error {
+    text-align: center;
+    margin: 10px 0;
+}
+
+#error {
+    color: #ffdddd;
+    background: rgba(255, 0, 0, 0.2);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Hidden utility */
+.hidden {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .card {
+        padding: 20px;
+    }
+
+    #temperature {
+        font-size: 2rem;
+    }
+}
